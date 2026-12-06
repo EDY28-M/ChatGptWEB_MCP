@@ -1,0 +1,17 @@
+# Rust build output
+/target
+
+# Local build artifacts
+*.exe
+/codex-free
+/codex-free
+
+# Leftovers from the previous Bun/TypeScript build
+node_modules/
+
+# Source archive drops (reference material, not part of the repo)
+*.zip
+
+# Local OS and credential files
+.DS_Store
+*.key
